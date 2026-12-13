@@ -1,0 +1,9 @@
+(version 1)
+# TPS25947 RPW0010A HotRod land pattern (TI/EasyEDA): IN/OUT bars and pins are 0.20-0.215 mm apart by design
+(rule "U10_hotrod_pitch"
+  (condition "A.memberOfFootprint('U10') && B.memberOfFootprint('U10')")
+  (constraint clearance (min 0.15mm)))
+# v4 M3: GND (and other) pour stays >= 0.25 mm from every U10 pad of another net
+(rule "U10_pour_pullback"
+  (condition "A.Type == 'Zone' && B.memberOfFootprint('U10')")
+  (constraint clearance (min 0.25mm)))

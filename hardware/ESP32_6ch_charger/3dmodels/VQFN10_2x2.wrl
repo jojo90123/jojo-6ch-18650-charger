@@ -1,0 +1,67 @@
+#VRML V2.0 utf8
+#kicad StepUp wrl exported (mm)
+#placeholder model for Jojo charger
+
+Shape {
+  appearance Appearance { material DEF BLK Material {
+  ambientIntensity 0.200
+  diffuseColor 0.120 0.120 0.130
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.200
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -0.393701 0.393701 0.000000,
+    0.393701 0.393701 0.000000,
+    0.393701 -0.393701 0.000000,
+    -0.393701 -0.393701 0.000000,
+    -0.393701 0.393701 0.295276,
+    0.393701 0.393701 0.295276,
+    0.393701 -0.393701 0.295276,
+    -0.393701 -0.393701 0.295276
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF WHT Material {
+  ambientIntensity 0.200
+  diffuseColor 0.900 0.900 0.900
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.200
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -0.334646 0.334646 0.295276,
+    -0.236220 0.334646 0.295276,
+    -0.236220 0.236220 0.295276,
+    -0.334646 0.236220 0.295276,
+    -0.334646 0.334646 0.303150,
+    -0.236220 0.334646 0.303150,
+    -0.236220 0.236220 0.303150,
+    -0.334646 0.236220 0.303150
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}

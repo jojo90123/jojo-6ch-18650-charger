@@ -1,0 +1,21 @@
+Mouser Part Number,Manufacturer Part Number,Manufacturer,Quantity,Description,Ref
+,TP4056-42-ESOP8,Top Power ASIC,6,NOT STOCKED AT MOUSER as a bare chip (only appears on a MikroE Click board). Buy from LCSC C16581 or AliExpress. ESOP-8 1 A Li-ion charger; TEMP to GND; solder the exposed pad from the back.,U1-U6
+,AO3401A,Alpha & Omega Semiconductor,6,"P-channel MOSFET 30 V 4 A SOT-23. Reverse-battery FET: SOURCE=TP4056 BAT, DRAIN=cell B+, GATE via 100 k to SOURCE. Not found on Mouser; buy from LCSC C15127 or DigiKey. Do not substitute without checking SOT-23 pinout.",Q1-Q6
+863-MMBT3904LT1G,MMBT3904LT1G,onsemi,6,"NPN 40 V 200 mA SOT-23. Per-channel gate control: collector to AO3401 gate, emitter to GND, base via 100 k to cell B+. Turns the P-FET on only when B+ is positive.",QN1-QN6
+595-CD4051BNSR,CD4051BNSR,Texas Instruments,1,"8:1 analog mux, SOP-16 NS package (5.3 mm / 208 mil). VDD=3.3 V; VEE=VSS=INH=GND. Y0-Y5 cell senses; Y6 5 V divider; Y7 NTC; COM to ESP32 GPIO0.",U7
+595-PCF8574DWR,PCF8574DWR,Texas Instruments,1,"I2C I/O expander, SOIC-16 (chip, not a module). Tie A0/A1/A2 to GND for address 0x20. P0-P5 drive CE1-CE6. Used instead of NXP PCF8574T (EOL). Do not use PCF8574A (different address).",U8
+,RC0805FR-072K4L,Yageo,6,"2.4 kOhm 1% 0805. TP4056 PROG, I_charge ≈ 1200/R ≈ 500 mA. Use 7.5 kOhm if the 5 V supply is only 1 A.",RP1-RP6
+603-RC0805FR-0710KL,RC0805FR-0710KL,Yageo,8,10 kOhm 1% 0805. CE pull-ups to 3.3 V (not 5 V) x6; 5 V-monitor divider bottom (R5L); NTC pull-up (RNTC).,RCE1-RCE6 R5L RNTC
+,RC0805FR-07100KL,Yageo,24,100 kOhm 1% 0805. Cell dividers RH/RL x12; P-FET gate-to-source pull-ups RGS x6; NPN base resistors RB x6.,RH1-RH6 RL1-RL6 RGS1-RGS6 RB1-RB6
+,RC0805FR-074K7L,Yageo,2,4.7 kOhm 1% 0805. I2C pull-ups on SDA and SCL to 3.3 V.,RPU1 RPU2
+,RC0805FR-075K1L,Yageo,2,5.1 kOhm 1% 0805. USB-C CC1 and CC2 pulldowns to GND.,RCC1 RCC2
+,RC0805FR-0720KL,Yageo,1,20 kOhm 1% 0805. 5 V input monitor divider top (with R5L 10 k: 5 V → 1.67 V at Y6).,R5H
+,NCP21XV103J03RA,Murata,1,"10 kOhm NTC thermistor, 0805, B≈3900-3950 K class. Board temperature: 3.3 V — RNTC — Y7 — RT1 — GND. Confirm B-value in software calibration. Mouser PN left blank (not verified on mouser.com this turn).",RT1
+,1N4148W-7-F,Diodes Incorporated,6,"Switching diode SOD-123. Clamp at each cell-divider midpoint: anode to GND, cathode to the sense node.",D1-D6
+,16PX220MEFC6.3X11,Rubycon,1,"220 uF 16 V radial electrolytic, 6.3x11 mm, 2.5 mm pitch. Bulk cap on the 5 V input. Observe polarity.",C1
+81-C0805C104K5RACTU,C0805C104K5RACTU,KEMET,4,100 nF 50 V X7R 0805. Decoupling: 5 V input (C2); CD4051 VDD (C3); PCF8574 VDD (C4); ESP32 ADC/GPIO0 (C5).,C2 C3 C4 C5
+,C0805C106K4RACTU,KEMET,13,10 uF 16 V X7R 0805. TP4056 VCC bypass x6; TP4056 BAT bypass x6; 3.3 V rail bulk (C6).,CV1-CV6 CB1-CB6 C6
+,TYPE-C 16P through-hole,see note,1,"USB-C 16-pin through-hole receptacle, 3 A class, with CC1/CC2. Not uniquely identified at Mouser this turn; search 'USB C 16P TH' or use LCSC C3151747 (SHOU HAN TYPE-C 16PLC-H10.0).",J1
+,18650 battery holder TH,see note,6,Single-cell horizontal through-hole 18650 holder. Optional: use B+/B- pads instead. Not uniquely identified at Mouser this turn; Keystone 1042-style or LCSC C5290176.,BH1-BH6
+,SSW-108-01-T-S or equiv.,Samtec or equiv.,2,2.54 mm 1x8 female socket headers for the ESP32-C3 Super Mini (module excluded). Most Super Mini boards are two 8-pin rows — confirm yours. Mouser PN left blank.,J2A J2B
+,SSW-104-01-T-S or equiv.,Samtec or equiv.,1,2.54 mm 1x4 female socket header for the 0.96 in SSD1306 OLED (module excluded). Pin order GND / VDD / SCK / SDA. Mouser PN left blank.,J3

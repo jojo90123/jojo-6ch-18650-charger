@@ -1,0 +1,21 @@
+Ref,Qty,Value,Package,Description,LCSC
+U1-U6,6,TP4056-42,ESOP-8,1 A single-cell Li-ion charger (Top Power). TEMP to GND; CHRG/STDBY left open; solder the exposed pad from the back through a large via/hole.,C16581
+Q1-Q6,6,AO3401A,SOT-23,"P-channel MOSFET reverse-battery protection (AOS). SOURCE to TP4056 BAT; DRAIN to cell B+; GATE through 100 k to SOURCE (OFF by default), also to Qn collector. Do not tie the gate to GND.",C15127
+QN1-QN6,6,MMBT3904,SOT-23,"NPN gate control for the AO3401. Collector to P-FET gate, emitter to GND, base through 100 k to cell B+. Turns the P-FET on only when B+ is positive. LCSC number not re-verified this turn.",
+U7,1,CD4051BNSR,SO-16 NS (5.3 mm / 208 mil),TI 8:1 analog mux. VDD=3.3 V; VEE=VSS=INH=GND. Y0-Y5=cell senses; Y6=5 V divider; Y7=NTC; COM to ESP32 GPIO0.,C87646
+U8,1,PCF8574T,SOIC-16-300mil,"NXP PCF8574T/3,518 I2C I/O expander CHIP (not a module). Tie A0 A1 A2 to GND for address 0x20. P0-P5 drive CE1-CE6. Do not use PCF8574A (different address). NXP is near EOL; HGSEMI PCF8574T is a compatible substitute.",C7605
+RP1-RP6,6,2.4k 1%,0805,TP4056 PROG resistors. I_charge ≈ 1200/R ≈ 500 mA. Use 7.5 k if the 5 V supply is only 1 A.,C17526
+RCE1-RCE6 R5L RNTC,8,10k 1%,0805,CE pull-ups to 3.3 V (not 5 V) x6; 5 V monitor divider bottom (R5L); NTC pull-up from 3.3 V to Y7 (RNTC). Gate-to-GND resistors removed — they would turn the P-FET on during a reverse insertion.,C17414
+RH1-RH6 RL1-RL6 RGS1-RGS6 RB1-RB6,24,100k 1%,0805,100 k 1% 0805. Cell dividers (top and bottom) x12; AO3401 gate-to-source pull-ups RGS x6 (keeps FET OFF by default); NPN base resistors RB x6 to cell B+.,C149504
+RPU1 RPU2,2,4.7k 1%,0805,I2C pull-ups on SDA and SCL to 3.3 V (also keeps ESP32-C3 GPIO8/9 HIGH at boot).,C17673
+RCC1 RCC2,2,5.1k 1%,0805,USB-C CC1 and CC2 pulldowns to GND so a USB-C charger will output 5 V.,C27834
+R5H,1,20k 1%,0805,5 V input monitor divider top. With R5L 10 k: 5 V → 1.67 V at CD4051 Y6.,C4328
+RT1,1,10k NTC 3950K,0805,Board-temperature NTC (10 k at 25 °C; B25/50=3950 K). 3.3 V — RNTC 10 k — Y7 — RT1 — GND.,C2892549
+D1-D6,6,1N4148W,SOD-123,Clamp diodes at each cell-divider midpoint. Anode to GND; cathode to the sense node. Protects the mux if a cell is inserted backwards.,C81598
+C1,1,220uF 16V,Radial 6.3x11 mm (TH 2.5 mm pitch),Bulk capacitor on the 5 V input (Rubycon). Observe polarity.,C1585343
+C2 C3 C4 C5,4,100nF 50V X7R,0805,Decoupling: 5 V input (C2); CD4051 VDD (C3); PCF8574 VDD (C4); ESP32 ADC/GPIO0 (C5).,C49678
+CV1-CV6 CB1-CB6 C6,13,10uF 16V X7R,0805,TP4056 VCC bypass x6; TP4056 BAT bypass x6; 3.3 V rail bulk (C6).,C326595
+J1,1,USB-C 16P,Through-hole,USB-C receptacle (SHOU HAN TYPE-C 16PLC-H10.0) rated 3 A. Wire all VBUS and GND pins; CC1/CC2 go to RCC1/RCC2. Still a bit fiddly to solder; a mid-mount SMT Type-C is harder.,C3151747
+BH1-BH6,6,18650 holder,Through-hole,Single-cell horizontal 18650 holder (MYOUNG BH-18650-A1AJ005). Optional: use B+/B- pads instead if you do not want holders on the board.,C5290176
+J2A J2B,2,1x8 2.54 mm female,Through-hole,Socket headers for the ESP32-C3 Super Mini (module itself is not on this BOM). Most Super Mini boards are two 8-pin rows at 2.54 mm — confirm against your module before ordering.,C225505
+J3,1,1x4 2.54 mm female,Through-hole,Socket header for the 0.96 in SSD1306 OLED (module itself is not on this BOM). Pin order GND / VDD / SCK / SDA.,C2718488

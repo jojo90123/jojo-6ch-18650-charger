@@ -1,0 +1,195 @@
+#VRML V2.0 utf8
+#kicad StepUp wrl exported (mm)
+#placeholder model for Jojo charger
+
+Shape {
+  appearance Appearance { material DEF STEEL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.560 0.580
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.759843 0.833858 0.000000,
+    1.759843 0.833858 0.000000,
+    1.759843 -1.843307 0.000000,
+    -1.759843 -1.843307 0.000000,
+    -1.759843 0.833858 1.283465,
+    1.759843 0.833858 1.283465,
+    1.759843 -1.843307 1.283465,
+    -1.759843 -1.843307 1.283465
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF DARK Material {
+  ambientIntensity 0.200
+  diffuseColor 0.080 0.080 0.080
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.200
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.417323 -1.843307 0.216535,
+    1.417323 -1.843307 0.216535,
+    1.417323 -1.855118 0.216535,
+    -1.417323 -1.855118 0.216535,
+    -1.417323 -1.843307 1.062992,
+    1.417323 -1.843307 1.062992,
+    1.417323 -1.855118 1.062992,
+    -1.417323 -1.855118 1.062992
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF STEEL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.560 0.580
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.799213 0.914173 -0.551181,
+    -1.602362 0.914173 -0.551181,
+    -1.602362 0.362992 -0.551181,
+    -1.799213 0.362992 -0.551181,
+    -1.799213 0.914173 0.000000,
+    -1.602362 0.914173 0.000000,
+    -1.602362 0.362992 0.000000,
+    -1.799213 0.362992 0.000000
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF STEEL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.560 0.580
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.799213 -0.542520 -0.551181,
+    -1.602362 -0.542520 -0.551181,
+    -1.602362 -1.093701 -0.551181,
+    -1.799213 -1.093701 -0.551181,
+    -1.799213 -0.542520 0.000000,
+    -1.602362 -0.542520 0.000000,
+    -1.602362 -1.093701 0.000000,
+    -1.799213 -1.093701 0.000000
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF STEEL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.560 0.580
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    1.602362 0.914173 -0.551181,
+    1.799213 0.914173 -0.551181,
+    1.799213 0.362992 -0.551181,
+    1.602362 0.362992 -0.551181,
+    1.602362 0.914173 0.000000,
+    1.799213 0.914173 0.000000,
+    1.799213 0.362992 0.000000,
+    1.602362 0.362992 0.000000
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF STEEL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.560 0.580
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    1.602362 -0.542520 -0.551181,
+    1.799213 -0.542520 -0.551181,
+    1.799213 -1.093701 -0.551181,
+    1.602362 -1.093701 -0.551181,
+    1.602362 -0.542520 0.000000,
+    1.799213 -0.542520 0.000000,
+    1.799213 -1.093701 0.000000,
+    1.602362 -1.093701 0.000000
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
