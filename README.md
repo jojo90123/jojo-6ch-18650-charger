@@ -11,6 +11,13 @@ An open-source board that charges <b>six 18650 lithium-ion cells at once</b>, wi
   <img alt="Open source hardware" src="https://img.shields.io/badge/hardware-open%20source-brightgreen.svg">
 </p>
 
+> **Two versions of this charger exist.** Same 74 × 98 mm board, same six channels, same firmware. Only the power input differs.
+>
+> | Version | Power input | Repository |
+> |---|---|---|
+> | **USB-C** (this repository, newer) | USB-C, 5 V only, behind a TI TPS259470A eFuse with over-voltage cut-off | you are here |
+> | **Barrel jack** | DC-005 barrel jack, 5 V, with a PTC fuse and a 5 V TVS diode, no over-voltage cut-off | [jojo-6ch-18650-charger-barrel-jack](https://github.com/jojo90123/jojo-6ch-18650-charger-barrel-jack) |
+
 ![Board render](docs/images/ESP32_6ch_charger_isometric.png)
 
 ## What is it?
